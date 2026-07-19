@@ -1,0 +1,25 @@
+GIT COMMIT + PUSH CHECKLIST (run from repo root: /workspaces/de-ai-master-roadmap)
+=====================================================================
+
+1. Check what's changed:
+   git status
+
+2. (If needed) exclude generated/output files from tracking:
+   echo "path/to/ignore/" >> .gitignore
+
+3. Stage the specific files you want to commit (avoid "git add ." blindly):
+   git add <file1> <file2> ...
+
+4. Confirm what's staged:
+   git status
+
+5. Commit with a clear message describing what changed:
+   git commit -m "short description of what was added/changed"
+
+6. Push to GitHub:
+   git push origin main
+
+NOTES:
+- Never commit generated output folders (e.g. Spark write outputs) - add them to .gitignore instead.
+- Always run git status before AND after staging, to confirm exactly what's included.
+- "origin" = your own repo. "upstream" = subhamkharwal/pyspark-zero-to-hero (source repo).

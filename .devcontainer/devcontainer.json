@@ -12,7 +12,11 @@
       "extensions": [
         "ms-python.python",
         "ms-toolsai.jupyter"
-      ]
+      ],
+      "settings": {
+        "extensions.autoUpdate": true,
+        "extensions.autoCheckUpdates": true
+      }
     }
   }
 }
